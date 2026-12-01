@@ -85,7 +85,7 @@ button.button:disabled {
   margin-bottom: 140px;
 }
 
-.title-large {
+.title-large, .news__title, .faq__title {
   max-width: 596px;
   margin-bottom: 40px;
   font-family: Oswald, sans-serif;
